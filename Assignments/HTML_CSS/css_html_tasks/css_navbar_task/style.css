@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  background-color:gray;
+}
+
+.logo-mark {
+  height: 60px;
+  width: 90px;
+  display: grid;
+  place-items: center;
+  border: 2px solid black;
+  font-weight: 700;
+}
+
+.menu {
+  margin-left: auto;
+}
+
+.menu a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+  font-size: larger;
+  font-weight: 400;
+}

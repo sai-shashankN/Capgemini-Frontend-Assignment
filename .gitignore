@@ -1,0 +1,39 @@
+﻿# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.vite/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / local config
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Java/backend leftovers should stay out of this frontend learning folder
+target/
+*.class
+*.jar
+*.war
+.classpath
+.project
+.settings/
+
+# Local/generated reference material
+_reports/
+references/overlap_notes/
